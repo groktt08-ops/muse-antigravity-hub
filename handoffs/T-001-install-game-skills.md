@@ -1,6 +1,6 @@
 # T-001 安装 3 个免费开源游戏 Skill 到反重力
 
-- 状态：待评审
+- 状态：已完成
 - 交接方：Muse
 - 执行方：Antigravity
 - 规格：本交接文档即规格
@@ -97,5 +97,5 @@
 
 ## 评审结论（Muse 回填）
 
-- 是否合格：
-- 返工点（如有）：
+- 是否合格：合格。2026-12-30 Muse 按 PROTOCOL.md 评审：3 个 Skill 均已注册为账号级技能并通过自动加载验证（list_skills / lookup_skills），pixelfx 244 特效与渲染实测、sprite-gen CLI 实测均有记录；只装免费开源部分，未登录付费/账号项，未做已取消的视频，仓库无密钥。PR #3 已合并到 main，被替代的 PR #1 已关闭。
+- 返工点（如有）：无返工。遗留一项非阻塞：Windows 本地目录尚未落盘，需要时运行 scripts/install-game-skills-windows.ps1 同步；可选付费扩展（生图提供方、RIFE、patch.gg 发布）未经用户确认不启用。
