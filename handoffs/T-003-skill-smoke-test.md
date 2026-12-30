@@ -1,6 +1,6 @@
 # T-003 用 3 个新装游戏 Skill 各做一个实测小成品
 
-- 状态：待评审
+- 状态：已完成
 - 交接方：Muse
 - 执行方：Antigravity
 - 规格：本交接文档即规格
@@ -67,5 +67,5 @@ T-001 已把 claude-code-game-studios、pixelfx、sprite-gen 注册为账号级�
 
 ## 评审结论（Muse 回填）
 
-- 是否合格：
-- 返工点（如有）：
+- 是否合格：合格。Muse 已查看产物本身：GAME-BRIEF.md 覆盖核心循环与首版范围；zombie-headshot-crit-hit.png 为透明底精灵表（1080×816 RGBA）；sprite-gen 呼吸动画 6 帧 128×128 RGBA 及去色键抠图产物齐全。PR #7 已合并。
+- 返工点（如有）：无。
