@@ -21,3 +21,9 @@
 - 第一轮“隔空协作”跑通：Muse 写规范与交接单 → 反重力执行回填提 PR → Muse 评审合并。
 - 遗留非阻塞项：Windows 本地技能目录尚未落盘，需要时运行 `scripts/install-game-skills-windows.ps1`；可选付费扩展（sprite-gen 生图/生视频提供方、ffmpeg/RIFE、patch.gg 发布）未经用户确认不启用。
 - 经验：旧对话连续报错时不要硬重试，换新对话或改走仓库交接；交接文档写清约束（免费开源、取消项）能避免执行方越界。
+
+## 第 2 轮：T-003 三个 Skill 实测小成品（2026-12-30）
+
+- 用户要求 Muse 给反重力派任务；Muse 派 T-003：claude-code-game-studios 写地球末日游戏简报、pixelfx 导出丧尸爆头精灵表、sprite-gen 免费本地实测，交接文档合并到 main 后由用户传话通知反重力。
+- 反重力执行完成并提 PR #7：`projects/earth-last-day/GAME-BRIEF.md`、透明底精灵表 `zombie-headshot-crit-hit.png`（1080×816 RGBA）、sprite-gen 呼吸动画 6 帧（128×128 RGBA）与去色键抠图产物。
+- Muse 查看产物本身评审合格，合并 PR #7 并回填结论，T-003 标记已完成。
