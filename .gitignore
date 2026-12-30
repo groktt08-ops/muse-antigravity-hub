@@ -1,0 +1,26 @@
+# Secrets & environment variables (NEVER commit to a public repo)
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credentials*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+*.pyc
+.venv/
+venv/
+target/
+*.log
